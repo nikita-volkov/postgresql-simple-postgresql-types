@@ -4,9 +4,9 @@ import Database.PostgreSQL.Simple.PostgresqlTypes ()
 import IntegrationTests.Scopes
 import IntegrationTests.Scripts
 import qualified PostgresqlTypes as Pt
+import Prelude
 import Test.Hspec
 import Test.QuickCheck.Instances ()
-import Prelude
 
 main :: IO ()
 main =

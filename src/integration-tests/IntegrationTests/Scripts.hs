@@ -14,10 +14,10 @@ import qualified Database.PostgreSQL.Simple.PostgresqlTypes ()
 import qualified Database.PostgreSQL.Simple.ToField as Ps
 import qualified Database.PostgreSQL.Simple.Types as Ps
 import qualified PostgresqlTypes.Algebra as Pta
+import Prelude
 import Test.Hspec
 import Test.QuickCheck ((===))
 import qualified Test.QuickCheck as QuickCheck
-import Prelude
 
 -- | Test roundtrip encoding/decoding via postgresql-simple
 mappingSpec ::

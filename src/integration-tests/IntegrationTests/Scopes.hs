@@ -12,9 +12,9 @@ import Data.Word
 import qualified Database.PostgreSQL.Simple as Ps
 import qualified Database.PostgreSQL.Simple.PostgresqlTypes ()
 import qualified Database.PostgreSQL.Simple.Types as Ps
+import Prelude
 import Test.Hspec
 import qualified TestcontainersPostgresql
-import Prelude
 
 -- | Run specs with a PostgreSQL container
 withContainer :: Text -> SpecWith (Text, Word16) -> Spec
