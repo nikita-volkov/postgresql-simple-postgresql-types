@@ -1,3 +1,9 @@
+# Upcoming
+
+## Breaking
+
+- Upgraded to `postgresql-types` v0.2 and `postgresql-types-algebra` v0.4, which carry the range-type redesign upstream. The instances in this package are unchanged from the caller's perspective.
+
 # v0.1.3.0
 
 # v0.1.2.0
